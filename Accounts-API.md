@@ -62,15 +62,31 @@ JSON Body : {
 
 # Errors
 
-### Bad Request (400) errors
+## Bad Request (400) errors
 
-#### Missing parameter error
+### Missing parameter error
 
-__Status :__ 400  
-__Body :__ `{"message": "missing.<parameter>"}` where `<parameter>` can either be `username`, `password`,  `password_confirmation` or `email`  
+__Status :__ 400
+
+__Body :__ 
+```
+{
+  "status" : 400,
+  "field" : "<field>",
+  "error" : "required",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#missing-parameter-error"
+}
+```
+
+where `<field>` can either be :
+- `username`
+- `password`
+- `password_confirmation`
+- `email`
+
 __Meaning :__ You have not given a mandatory parameter. See the parameters section for more details about the mandatory parameters.
 
-### Unprocessable entity (422) errors
+__Solution :__ Provide a value for the missing parameter.
 
 #### Email already used
 
