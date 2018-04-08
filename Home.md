@@ -1,7 +1,7 @@
 # Arkaan
 
+[Accounts API](https://github.com/jdr-tools/wiki/wiki#accounts-api)  
 [Sessions API](https://github.com/jdr-tools/wiki/wiki#sessions-api)
-[Accounts API](https://github.com/jdr-tools/wiki/wiki#accounts-api)
 
 ## Accounts API
 1. [Creation of an account](https://github.com/jdr-tools/wiki/wiki/Accounts-API#creation-of-an-account)  
