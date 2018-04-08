@@ -88,19 +88,42 @@ __Meaning :__ You have not given a mandatory parameter. See the parameters secti
 
 __Solution :__ Provide a value for the missing parameter.
 
-#### Email already used
+### Email already used
 
-__Status :__ 422  
-__Body :__ `{"message": "account.email.uniq"}`  
-__Meaning :__ The email is already used in our database.  
+__Status :__ 400
+ 
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "email",
+  "error" : "uniq",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#email-already-used"
+}
+```
+
+__Meaning :__ The email is already used in our database.
+
 __Solution :__ Provide another email in the dedicated field.
 
 ### Email with a wrong format
 
-__Status :__ 422  
-__Body :__ `{"message": "account.email.format"}`  
-__Meaning :__ The email is given in a wrong format.  
-__Format :__ `/\A[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\z/`  
+__Status :__ 400
+
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "email",
+  "error" : "pattern",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#email-with-a-wrong-format"
+}
+```
+
+__Meaning :__ The email is given in a wrong format.
+
+__Format :__ `/\A[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\z/`
+
 __Solution :__ Change the value given in the `email` field for one with the correct format, or contact us if you're giving a valid email address, but not corresponding to the given format.
 
 #### Password confirmation not matching
