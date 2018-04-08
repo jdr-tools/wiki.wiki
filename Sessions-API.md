@@ -4,6 +4,7 @@ This API is used to manage the sessions of an account. A session is an object ho
 
 __URL :__ `https://arkaan-sessions.herokuapp.com/`
 __Mapping :__ All routes are mapped on the `/sessions` route.
+__Note :__ All the routes on this service are premium, and can only be used by premium applications.
 
 # Creation of a session
 
