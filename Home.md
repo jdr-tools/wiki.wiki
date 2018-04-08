@@ -1,5 +1,7 @@
 # Arkaan
 
+https://github.com/jdr-tools/wiki/wiki#sessions-api
+
 ## Sessions API
 
 1. [Creation of a session](https://github.com/jdr-tools/wiki/wiki/Sessions-API#creation-of-a-session)  
