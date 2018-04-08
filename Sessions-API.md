@@ -11,6 +11,10 @@ __Note :__ All the routes on this service are premium, and can only be used by p
 
 # Creation of a session
 
+1. [Example](https://github.com/jdr-tools/wiki/wiki/Sessions-API#example)
+2. [403 errors](https://github.com/jdr-tools/wiki/wiki/Sessions-API#403-errors-forbidden)
+3. [404 errors](https://github.com/jdr-tools/wiki/wiki/Sessions-API#404-errors-not-found)
+
 ## Example
 
 ### Request
@@ -84,6 +88,9 @@ __Solution :__ Check the spelling of the username you sent.
 
 # Getting a session
 
+1. [Example](https://github.com/jdr-tools/wiki/wiki/Sessions-API#example-1)
+2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Sessions-API#404-errors-not-found-1)
+
 ## Example
 
 ### Request
@@ -127,6 +134,9 @@ __Solution :__ Check the spelling of the session ID you sent.
 [Back to top](https://github.com/jdr-tools/wiki/wiki/Sessions-API)
 
 # Deleting a session
+
+1. [Example](https://github.com/jdr-tools/wiki/wiki/Sessions-API#example-2)
+2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Sessions-API#404-errors-not-found-2)
 
 ## Example
 
