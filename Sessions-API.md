@@ -78,6 +78,26 @@ __Solution :__ Check the spelling of the username you sent.
 
 # Getting a session
 
+## Example
+
+### Request
+```
+GET /sessions/<valid session ID>
+Headers: {
+  "Content-Type" : "application/json"
+}
+```
+
+### Response
+```
+Status : 200
+JSON Body : {
+  "account_id" : "<account ID>"
+  "created_at" : "<creation date>",
+  "token" : "<session token>"
+}
+```
+
 ## 404 errors (Not Found)
 
 ### Session not found
