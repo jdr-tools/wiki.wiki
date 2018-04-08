@@ -9,7 +9,7 @@ __Mapping :__ All routes are mapped on the `/sessions` route.
 
 ## 403 errors (Forbidden)
 
-### The given password doesn't match the password of the account
+### Password not matching
 
 __Status :__ `403` (`Forbidden`)
 
@@ -18,5 +18,10 @@ __Body :__
 {
   "status" : 403,
   "field" : "password",
-  "
+  "error" : "wrong",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Sessions-API#password-not-matching"
 ```
+
+__Meaning :__ the string you provided in the `password` field seem to not be the same than the password associated to the user with the username provided in the `username` field.
+
+__Solution :__ Prompt the user to enter another password and make a new request.
