@@ -126,25 +126,52 @@ __Format :__ `/\A[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\z/`
 
 __Solution :__ Change the value given in the `email` field for one with the correct format, or contact us if you're giving a valid email address, but not corresponding to the given format.
 
-#### Password confirmation not matching
+### Password confirmation not matching
 
-__Status :__ 422  
-__Body :__ `{"message": "account.password.confirmation"}`  
-__Meaning :__ The `password_confirmation` field doesn't match the `password` field  
+__Status :__ 400
+
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "password_confirmation",
+  "error" : "confirmation",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#password-confirmation-not-matching"
+}
+```
+
+__Meaning :__ The `password_confirmation` field doesn't match the `password` field
+
 __Solution :__ Provide identical values for the `password` and `password_confirmation` fields
 
-#### Username already used
+### Username already used
 
-__Status :__ 422  
-__Body :__ `{"message": "account.username.uniq"}`  
-__Meaning :__ The username is already used in our database.  
+__Status :__ 400
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "username",
+  "error" : "uniq",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-already-used"
+}
+```
+__Meaning :__ The username is already used in our database.
+
 __Solution :__ Provide another username in the dedicated field.
 
-#### Username too short
+### Username too short
 
-__Status :__ 422  
-__Body :__ `{"message": "account.username.too_short"}`  
-__Meaning :__ You gave a username chorter than 6 characters.  
+__Status :__ 400
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "username",
+  "error" : "minlength",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-too-short"
+}
+```
+__Meaning :__ You gave a username chorter than 6 characters.
+
 __Solution :__ Provide a longer username in the dedicated field.
-
-#### Username not given
