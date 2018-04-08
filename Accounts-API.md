@@ -15,7 +15,7 @@ __URL :__ `https://arkaan-gateway.herokuapp.com/accounts`
 ## Parameters
 
 | field name            | field type            | required | uniq |
-|-----------------------|-----------------------|---------|------|
+|-----------------------|-----------------------|----------|------|
 | username              | string                | yes      | yes  |
 | email                 | string                | yes      | yes  |
 | password              | string                | yes      | no   |
