@@ -1,6 +1,13 @@
 # Arkaan
 
 [Sessions API](https://github.com/jdr-tools/wiki/wiki#sessions-api)
+[Accounts API](https://github.com/jdr-tools/wiki/wiki#accounts-api)
+
+## Accounts API
+1. [Creation of an account](https://github.com/jdr-tools/wiki/wiki/Accounts-API#creation-of-an-account)  
+  1.1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Accounts-API#parameters)  
+  1.2. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example)  
+  1.3. [400 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#bad-request-400-errors)
 
 ## Sessions API
 
