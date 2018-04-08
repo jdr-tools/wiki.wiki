@@ -3,10 +3,39 @@
 This API is used to manage the sessions of an account. A session is an object holding informations about the connection of a given user account on a given device.
 
 __URL :__ `https://arkaan-sessions.herokuapp.com/`  
-__Mapping :__ All routes are mapped on the `/sessions` route.  
 __Note :__ All the routes on this service are premium, and can only be used by premium applications.
 
 # Creation of a session
+
+## Example
+
+### Request
+
+```
+POST /sessions
+Headers : {
+  "Content-Type" : "application/json"
+}
+JSON Body : {
+  "username": "<valid username>",
+  "password" : "<right password>"
+}
+```
+
+### Response
+
+```
+Status : 201,
+JSON Body : {
+  "account_id" : "<account ID>",
+  "created_at" : "<Date of creation>",
+  "token" : "<session token>"
+}
+```
+
+- The account ID is the one of the account creating the session.
+- The date of creation is an UTC date formatted as an ISO-8601 date.
+- The token is unique for this session and will be used in other requests.
 
 ## 403 errors (Forbidden)
 
