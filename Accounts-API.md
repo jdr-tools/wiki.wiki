@@ -1,4 +1,3 @@
-
 # Description
 
 This API is used to manage the accounts (getting informations, update, create).
@@ -8,6 +7,10 @@ __URL :__ `https://arkaan-gateway.herokuapp.com/accounts`
 1. [Creation of an account](https://github.com/jdr-tools/wiki/wiki/Accounts-API#creation-of-an-account)
 
 # Creation of an account
+
+1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Accounts-API#parameters)
+2. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example)
+3. [400 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#bad-request-400-errors)
 
 ## Parameters
 
