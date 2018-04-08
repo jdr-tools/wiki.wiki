@@ -25,3 +25,23 @@ __Body :__
 __Meaning :__ the string you provided in the `password` field seem to not be the same than the password associated to the user with the username provided in the `username` field.
 
 __Solution :__ Prompt the user to enter another password and make a new request.
+
+## 404 errors (Not Found)
+
+### Account not found
+
+__Status :__ 404,
+
+__Body :__
+```
+{
+  "status" : 404,
+  "field" : "username",
+  "error" : "unknown",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Sessions-API#account-not-found"
+}
+```
+
+__Meaning :__ The value you provided in the `username` field could not be linked to an existing account.
+
+__Solution :__ Check the spelling of the username you sent.
