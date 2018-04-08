@@ -1,6 +1,6 @@
 # Arkaan
 
-[Session API](https://github.com/jdr-tools/wiki/wiki#sessions-api)
+[Sessions API](https://github.com/jdr-tools/wiki/wiki#sessions-api)
 
 ## Sessions API
 
