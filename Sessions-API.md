@@ -5,6 +5,10 @@ This API is used to manage the sessions of an account. A session is an object ho
 __URL :__ `https://arkaan-sessions.herokuapp.com/`  
 __Note :__ All the routes on this service are premium, and can only be used by premium applications.
 
+1. [Creation of a session](https://github.com/jdr-tools/wiki/wiki/Sessions-API#creation-of-a-session)
+2. [Getting a session](https://github.com/jdr-tools/wiki/wiki/Sessions-API#getting-a-session)
+3. [Deleting a session](https://github.com/jdr-tools/wiki/wiki/Sessions-API#deleting-a-session)
+
 # Creation of a session
 
 ## Example
