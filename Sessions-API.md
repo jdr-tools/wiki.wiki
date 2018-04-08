@@ -45,3 +45,25 @@ __Body :__
 __Meaning :__ The value you provided in the `username` field could not be linked to an existing account.
 
 __Solution :__ Check the spelling of the username you sent.
+
+# Getting a session
+
+## 404 errors (Not Found)
+
+### Session not found
+
+__Status :__ 404,
+
+__Body :__
+```
+{
+  "status" : 404,
+  "field" : "session_id",
+  "error" : "unknown",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Sessions-API#session-not-found"
+}
+```
+
+__Meaning :__ The value you provided in the url for the session identifier could not be linked to an existing session.
+
+__Solution :__ Check the spelling of the session ID you sent.
