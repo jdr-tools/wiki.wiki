@@ -1,5 +1,15 @@
 # Example
 
+| field name            | field type            | required | uniq | minlength | pattern                                     | other                         |
+|-----------------------|-----------------------|----------|------|-----------|---------------------------------------------|-------------------------------|
+| username              | string                | yes      | yes  | 6         | -                                           | -                             |
+| email                 | string                | yes      | yes  | -         | /\A[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\z/ | -                             |
+| password              | string                | yes      | no   | -         | -                                           | -                             |
+| password_confirmation | string                | yes      | no   | -         | -                                           | Must be identical to password |
+| lastname              | string                | no       | no   | -         | -                                           | -                             |
+| firstname             | string                | no       | no   | -         | -                                           | -                             |
+| birthdate             | ISO-8601 UTC datetime | no       | no   | -         | -                                           | -                             |
+
 ## Request
 ```
 POST /accounts
