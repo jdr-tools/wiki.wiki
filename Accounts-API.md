@@ -14,15 +14,15 @@ __URL :__ `https://arkaan-gateway.herokuapp.com/accounts`
 
 ## Parameters
 
-| field name            | field type            | require | uniq |
+| field name            | field type            | required | uniq |
 |-----------------------|-----------------------|---------|------|
-| username              | string                | yes     | yes  |
-| email                 | string                | yes     | yes  |
-| password              | string                | yes     | no   |
-| password_confirmation | string                | yes     | no   |
-| lastname              | string                | no      | no   |
-| firstname             | string                | no      | no   |
-| birthdate             | ISO-8601 UTC datetime | no      | no   |
+| username              | string                | yes      | yes  |
+| email                 | string                | yes      | yes  |
+| password              | string                | yes      | no   |
+| password_confirmation | string                | yes      | no   |
+| lastname              | string                | no       | no   |
+| firstname             | string                | no       | no   |
+| birthdate             | ISO-8601 UTC datetime | no       | no   |
 
 __Notes :__
 - Emails must respect the regular expression `/\A[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\z/`
