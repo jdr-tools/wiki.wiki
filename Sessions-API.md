@@ -80,6 +80,8 @@ __Meaning :__ The value you provided in the `username` field could not be linked
 
 __Solution :__ Check the spelling of the username you sent.
 
+[Back to top](https://github.com/jdr-tools/wiki/wiki/Sessions-API)
+
 # Getting a session
 
 ## Example
@@ -122,7 +124,27 @@ __Meaning :__ The value you provided in the url for the session identifier could
 
 __Solution :__ Check the spelling of the session ID you sent.
 
+[Back to top](https://github.com/jdr-tools/wiki/wiki/Sessions-API)
+
 # Deleting a session
+
+## Example
+
+### Request
+```
+DELETE /sessions/<valid session ID>
+Headers : {
+  "Content-Type" : "application/json"
+}
+```
+
+### Response
+```
+Status : 200,
+JSON Body : {
+  "message" : "deleted"
+}
+```
 
 ## 404 errors (Not Found)
 
