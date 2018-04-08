@@ -2,7 +2,7 @@
 
 This API is used to manage the sessions of an account. A session is an object holding informations about the connection of a given user account on a given device.
 
-__URL :__ `https://arkaan-sessions.herokuapp.com/`  
+__URL :__ `https://arkaan-gateway.herokuapp.com/sessions`
 __Note :__ All the routes on this service are premium, and can only be used by premium applications.
 
 1. [Creation of a session](https://github.com/jdr-tools/wiki/wiki/Sessions-API#creation-of-a-session)
