@@ -3,6 +3,7 @@
 [Accounts API](https://github.com/jdr-tools/wiki/wiki#accounts-api)  
 [Invitations API](https://github.com/jdr-tools/wiki/wiki#invitations-api)  
 [Rights API](https://github.com/jdr-tools/wiki/wiki#rights-api)  
+[Services API](https://github.com/jdr-tools/wiki/wiki#services-api)  
 [Sessions API](https://github.com/jdr-tools/wiki/wiki#sessions-api)
 
 ## Accounts API
@@ -56,6 +57,11 @@
 2. [Deletion of a right](https://github.com/jdr-tools/wiki/wiki/Rights-API#deletion-of-a-right)  
   2.1. [Example](https://github.com/jdr-tools/wiki/wiki/Rights-API#example-1)  
   2.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Rights-API#404-errors-1)
+
+## Services API
+
+1. [Getting services list](https://github.com/jdr-tools/wiki/wiki/Services-API#getting-services-list)  
+  1.1. [Example](https://github.com/jdr-tools/wiki/wiki/Services-API#example)  
 
 ## Sessions API
 
