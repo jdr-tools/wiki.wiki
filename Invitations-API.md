@@ -10,6 +10,12 @@ __URL :__ `https://arkaan-gateway.herokuapp.com/invitations`
 
 # Creation of an invitation
 
+1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Invitations-API#parameters)
+1. [Example](https://github.com/jdr-tools/wiki/wiki/Invitations-API#example)
+1. [400 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#400-errors)
+1. [403 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#403-errors)
+1. [404 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#404-errors)
+
 ## Parameters
 
 ## Example
