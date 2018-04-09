@@ -1,6 +1,6 @@
 # Description
 
-This service manages the rights (creation and deletion). It's a premium-only service, meaning that only premium applications can access it.
+This service manages the rights (creation and deletion). Rights can usually only be modified by administrator of the application, they symbolize the access to feature in the frontend-side of the application (the backend being administrated by access to the routes itself).
 
 __URL :__ `https://arkaan-gateway.herokuapp.com/rights`
 
