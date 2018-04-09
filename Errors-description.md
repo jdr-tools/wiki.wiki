@@ -14,12 +14,32 @@ __Body :__
   "status" : 400,
   "field" : "<field>",
   "error" : "required",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#missing-parameter-error"
+  "docs" : "<documentation link>"
 }
 ```
 
-Where `<field>` is the name of the required field you didn't give.
+Where `<field>` is the name of the required field you didn't give and `<documentation link>` is the link to the specific documentation.
 
 __Meaning :__ You have not given a mandatory parameter. See the parameters section for more details about the mandatory parameters.
 
 __Solution :__ Provide a value for the missing parameter.
+
+### Field value already used
+
+__Status :__ 400
+
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "<field>",
+  "error" : "uniq",
+  "docs" : "<documentation link>"
+}
+```
+
+Where `<field>` is the name of the field with a value already existing in the database, and `<documentation link>` is the link to the specific documentation for the error.
+
+__Meaning :__ You did give a value for a field that already exists for this field in the database.
+
+__Solution :__ Provide another value for this field.
