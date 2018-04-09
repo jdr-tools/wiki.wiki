@@ -68,21 +68,9 @@ __Solution :__ Prompt the user to enter another password and make a new request.
 
 ### Account not found
 
-__Status :__ 404,
+__Field :__ `account_id`
 
-__Body :__
-```
-{
-  "status" : 404,
-  "field" : "username",
-  "error" : "unknown",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Sessions-API#account-not-found"
-}
-```
-
-__Meaning :__ The value you provided in the `username` field could not be linked to an existing account.
-
-__Solution :__ Check the spelling of the username you sent.
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
 [Back to top](https://github.com/jdr-tools/wiki/wiki/Sessions-API)
 
@@ -115,21 +103,9 @@ JSON Body : {
 
 ### Session not found
 
-__Status :__ 404,
+__Field :__ `session_id`
 
-__Body :__
-```
-{
-  "status" : 404,
-  "field" : "session_id",
-  "error" : "unknown",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Sessions-API#session-not-found"
-}
-```
-
-__Meaning :__ The value you provided in the url for the session identifier could not be linked to an existing session.
-
-__Solution :__ Check the spelling of the session ID you sent.
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
 [Back to top](https://github.com/jdr-tools/wiki/wiki/Sessions-API)
 
@@ -160,18 +136,8 @@ JSON Body : {
 
 ### Session not found
 
-__Status :__ 404,
+__Field :__ `session_id`
 
-__Body :__
-```
-{
-  "status" : 404,
-  "field" : "session_id",
-  "error" : "unknown",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Sessions-API#session-not-found"
-}
-```
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
-__Meaning :__ The value you provided in the url for the session identifier could not be linked to an existing session.
-
-__Solution :__ Check the spelling of the session ID you sent.
+[Back to top](https://github.com/jdr-tools/wiki/wiki/Sessions-API)
