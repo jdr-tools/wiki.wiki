@@ -9,7 +9,9 @@ __URL :__ `https://arkaan-gateway.herokuapp.com/rights`
 # Creation of an account
 
 1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Rights-API#parameters)
-1. [Example](https://github.com/jdr-tools/wiki/wiki/Rights-API#example)
+2. [Example](https://github.com/jdr-tools/wiki/wiki/Rights-API#example)
+3. [400 errors](https://github.com/jdr-tools/wiki/wiki/Rights-API#400-errors)
+4. [404 errors](https://github.com/jdr-tools/wiki/wiki/Rights-API#404-errors)
 
 ## Parameters
 
