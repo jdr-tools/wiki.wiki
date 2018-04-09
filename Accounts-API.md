@@ -68,11 +68,14 @@ JSON Body : {
 
 ## 400 errors
 
-1. [Missing parameter error](https://github.com/jdr-tools/wiki/wiki/Accounts-API#missing-parameter-error)
-2. [Email already used](https://github.com/jdr-tools/wiki/wiki/Accounts-API#email-already-used)
-3. [Email with a wrong format](https://github.com/jdr-tools/wiki/wiki/Accounts-API#password-confirmation-not-matching)
-4. [Username already used](https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-already-used)
-5. [Username too short](https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-too-short)
+1. [Missing username](https://github.com/jdr-tools/wiki/wiki/Accounts-API#missing-username)
+2. [Missing email](https://github.com/jdr-tools/wiki/wiki/Accounts-API#missing-email)
+3. [Missing password](https://github.com/jdr-tools/wiki/wiki/Accounts-API#missing-password)
+4. [Missing password confirmation](https://github.com/jdr-tools/wiki/wiki/Accounts-API#missing-password-confirmation)
+5. [Email already used](https://github.com/jdr-tools/wiki/wiki/Accounts-API#email-already-used)
+6. [Email with a wrong format](https://github.com/jdr-tools/wiki/wiki/Accounts-API#password-confirmation-not-matching)
+7. [Username already used](https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-already-used)
+8. [Username too short](https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-too-short)
 
 ### Missing username
 
