@@ -132,19 +132,9 @@ __Solution :__ Provide identical values for the `password` and `password_confirm
 
 ### Username already used
 
-__Status :__ 400
-__Body :__
-```
-{
-  "status" : 400,
-  "field" : "username",
-  "error" : "uniq",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-already-used"
-}
-```
-__Meaning :__ The username is already used in our database.
+__Field :__ `username`
 
-__Solution :__ Provide another username in the dedicated field.
+__See :__ `https://github.com/jdr-tools/wiki/wiki/Errors-description#field-value-already-used`
 
 ### Username too short
 
