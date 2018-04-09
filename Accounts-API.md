@@ -181,20 +181,9 @@ JSON Body : {
 
 ### Account ID not found
 
-__Status :__ 404
+__Field :__ `account_id` (in the URL)
 
-__Body :__
-```
-{
-  "status" : 404,
-  "field" : "account_id",
-  "error" : "unknown",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#account-id-not-found"
-}
-```
-__Meaning :__ You provided a unique identifier as URL parameter that does not belong to any account in the database.
-
-__Solution :__ Check the spelling of the account identifier you gave as route parameter.
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
 [Back to top](https://github.com/jdr-tools/wiki/wiki/Accounts-API)
 
@@ -240,20 +229,9 @@ JSON Body : {
 
 ### session ID not found
 
-__Status :__ 404
+__Field :__ `session_id`
 
-__Body :__
-```
-{
-  "status" : 404,
-  "field" : "session_id",
-  "error" : "unknown",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#session-id-not-found"
-}
-```
-__Meaning :__ You provided a unique identifier in the `session_id` that can't be linked to any session in the database.
-
-__Solution :__ Check the spelling of the session identifier you gave as route parameter.
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
 [Back to top](https://github.com/jdr-tools/wiki/wiki/Accounts-API)
 
@@ -323,59 +301,25 @@ JSON Body : {
 
 ### Missing password confirmation error
 
-__Status :__ 400
+__Field :__ `password_confirmation`
 
-__Body :__ 
-```
-{
-  "status" : 400,
-  "field" : "password_confirmation",
-  "error" : "required",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#missing-password-confirmation-error"
-}
-```
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
 
-__Meaning :__ You have not given the password confirmation when giving the password to change it.
-
-__Solution :__ Provide a value for the password confirmation if you want to change the password.
+__Note :__ This error only occurs if you provided a value for the `password` field.
 
 ### Email already used
 
-__Status :__ 400
- 
-__Body :__
-```
-{
-  "status" : 400,
-  "field" : "email",
-  "error" : "uniq",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#email-already-used-1"
-}
-```
+__Field :__ `email`
 
-__Meaning :__ The email is already used in our database.
-
-__Solution :__ Provide another email in the dedicated field.
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#field-value-already-used)
 
 ### Email with a wrong format
 
-__Status :__ 400
+__Field :__ `email`
 
-__Body :__
-```
-{
-  "status" : 400,
-  "field" : "email",
-  "error" : "pattern",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#email-with-a-wrong-format-1"
-}
-```
+__Regex :__ `/\A[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\z/`
 
-__Meaning :__ The email is given in a wrong format.
-
-__Format :__ `/\A[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\z/`
-
-__Solution :__ Change the value given in the `email` field for one with the correct format, or contact us if you're giving a valid email address, but not corresponding to the given format.
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#wrong-format)
 
 ### Password confirmation not matching
 
@@ -397,54 +341,24 @@ __Solution :__ Provide identical values for the `password` and `password_confirm
 
 ### Username already used
 
-__Status :__ 400
-__Body :__
-```
-{
-  "status" : 400,
-  "field" : "username",
-  "error" : "uniq",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-already-used-1"
-}
-```
-__Meaning :__ The username is already used in our database.
+__Field :__ `username`
 
-__Solution :__ Provide another username in the dedicated field.
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#field-value-already-used)
 
 ### Username too short
 
-__Status :__ 400
-__Body :__
-```
-{
-  "status" : 400,
-  "field" : "username",
-  "error" : "minlength",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-too-short-1"
-}
-```
-__Meaning :__ You gave a username chorter than 6 characters.
+__Field :__ `username`
 
-__Solution :__ Provide a longer username in the dedicated field.
+__Minlength :__ 6
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#minimum-length)
 
 ## 404 errors
 
 ### Session not found
 
-__Status :__ 404
+__Field :__ `session_id`
 
-__Body :__
-```
-{
-  "status" : 404,
-  "field" : "session_id",
-  "error" : "unknown",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#session-not-found"
-}
-```
-
-__Meaning :__ The value provided in the `session_id` field could not be linked to any session in the database.
-
-__Solution :__ check the spelling of the session ID you're sending.
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
 [Back to top](https://github.com/jdr-tools/wiki/wiki/Accounts-API)
