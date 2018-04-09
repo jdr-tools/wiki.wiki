@@ -148,19 +148,11 @@ __Solution :__ Provide another username in the dedicated field.
 
 ### Username too short
 
-__Status :__ 400
-__Body :__
-```
-{
-  "status" : 400,
-  "field" : "username",
-  "error" : "minlength",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-too-short"
-}
-```
-__Meaning :__ You gave a username chorter than 6 characters.
+__Field :__ `username`
 
-__Solution :__ Provide a longer username in the dedicated field.
+__Minlength :__ 6
+
+__See :__ `https://github.com/jdr-tools/wiki/wiki/Errors-description#minimum-length`
 
 [Back to top](https://github.com/jdr-tools/wiki/wiki/Accounts-API)
 
