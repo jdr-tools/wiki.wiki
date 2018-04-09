@@ -28,9 +28,9 @@ __Notes :__
 - Emails must respect the regular expression `/\A[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\z/`
 - Password confirmation must be identical to password
 
-# Example
+## Example
 
-## Request
+### Request
 ```
 POST /accounts
 Headers : {
@@ -40,21 +40,21 @@ JSON Body : {
   "username" : "Babausse"
   "password" : "fakepassword",
   "password_confirmation" : "fakepassword",
-  "email" : "fakemail@fake.com",
+  "email" : "courtois.vincent@outlook.com",
   "firstname" : "Vincent",
   "lastname" : "Courtois",
   "birthdate" : "1989-08-29T21:50:00+00:00"
 }
 ```
 
-## Response
+### Response
 ```
 Status : 201
 JSON Body : {
   "message": "created",
   "account": {
     "username" : "Babausse"
-    "email" : "fakemail@fake.com",
+    "email" : "courtois.vincent@outlook.com",
     "firstname" : "Vincent",
     "lastname" : "Courtois",
     "birthdate" : "1989-08-29T21:50:00+00:00"
@@ -62,8 +62,6 @@ JSON Body : {
   }
 }
 ```
-
-# Errors
 
 ## Bad Request (400) errors
 
@@ -180,3 +178,50 @@ __Meaning :__ You gave a username chorter than 6 characters.
 __Solution :__ Provide a longer username in the dedicated field.
 
 [Back to top](https://github.com/jdr-tools/wiki/wiki/Accounts-API)
+
+# Obtaining account informations
+
+## Example
+
+### Request
+```
+GET /accounts/<account ID>
+Headers : {
+  "Content-Type" : "application/json"
+}
+```
+
+### Response
+
+```
+Status : 200
+JSON Body : {
+  "account": {
+    "username": "Babausse",
+    "lastname": "Courtois",
+    "firstname": "Vincent",
+    "email": "courtois.vincent@outlook.com",
+    "birthdate": "1989-08-29T21:50:00+00:00",
+    "rights": []
+  }
+}
+```
+
+## 404 errors (Not Found)
+
+### Account ID not found
+
+__Status :__ 404
+
+__Body :__
+```
+{
+  "status" : 404,
+  "field" : "account_id",
+  "error" : "unknown",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#account-id-not-found"
+}
+```
+__Meaning :__ You provided a unique identifier as URL parameter that does not belong to any account in the database.
+
+__Solution :__ Check the spelling of the account identifier you gave as route parameter.
