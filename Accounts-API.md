@@ -13,7 +13,7 @@ __URL :__ `https://arkaan-gateway.herokuapp.com/accounts`
 
 1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Accounts-API#parameters)
 2. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example)
-3. [400 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#bad-request-400-errors)
+3. [400 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#400-errors)
 
 ## Parameters
 
