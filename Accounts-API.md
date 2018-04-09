@@ -100,21 +100,9 @@ __Solution :__ Provide a value for the missing parameter.
 
 ### Email already used
 
-__Status :__ 400
- 
-__Body :__
-```
-{
-  "status" : 400,
-  "field" : "email",
-  "error" : "uniq",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#email-already-used"
-}
-```
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#field-value-already-used)
 
-__Meaning :__ The email is already used in our database.
-
-__Solution :__ Provide another email in the dedicated field.
+__Field :__ `email`
 
 ### Email with a wrong format
 
