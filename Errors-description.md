@@ -84,9 +84,11 @@ __Meaning :__ You gave a value to the field that is too short, this should be lo
 
 __Solution :__ Provide a longer value for the field.
 
+## 404 errors
+
 ### Value not found
 
-__Status :__ 400
+__Status :__ 404
 
 __Body :__
 ```
