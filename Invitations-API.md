@@ -120,6 +120,8 @@ __Field :__ `username`
 
 __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
+[Back to top](https://github.com/jdr-tools/wiki/wiki/Invitations-API)
+
 # Update of an invitation
 
 1. [Example](https://github.com/jdr-tools/wiki/wiki/Invitations-API#example-1)
@@ -195,6 +197,8 @@ __Field :__ `session_id`
 
 __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
+[Back to top](https://github.com/jdr-tools/wiki/wiki/Invitations-API)
+
 # Deletion of an invitation
 
 1. [Example](https://github.com/jdr-tools/wiki/wiki/Invitations-API#example-2)
@@ -260,3 +264,5 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 __Field :__ `session_id`
 
 __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
+[Back to top](https://github.com/jdr-tools/wiki/wiki/Invitations-API)
