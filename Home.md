@@ -34,6 +34,18 @@
   1.4. [403 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#403-errors)  
   1.5. [404 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#404-errors)
 
+2. [Update of an invitation](https://github.com/jdr-tools/wiki/wiki/Invitations-API#update-of-an-invitation)  
+  2.1. [Example](https://github.com/jdr-tools/wiki/wiki/Invitations-API#example-1)  
+  2.2. [400 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#400-errors-1)  
+  2.3. [403 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#403-errors-1)  
+  2.4. [404 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#404-errors-1)
+
+3. [Deletion of an invitation](https://github.com/jdr-tools/wiki/wiki/Invitations-API#deletion-of-an-invitation)  
+  3.1. [Example](https://github.com/jdr-tools/wiki/wiki/Invitations-API#example-2)  
+  3.2. [400 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#400-errors-2)  
+  3.3. [403 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#403-errors-2)  
+  3.4. [404 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#404-errors-2)
+
 ## Rights API
 
 1. [Creation of a right](https://github.com/jdr-tools/wiki/wiki/Rights-API#creation-of-a-right)  
