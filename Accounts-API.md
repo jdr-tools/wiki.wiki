@@ -467,4 +467,24 @@ __Meaning :__ You gave a username chorter than 6 characters.
 
 __Solution :__ Provide a longer username in the dedicated field.
 
+## 404 errors
+
+### Session not found
+
+__Status :__ 404
+
+__Body :__
+```
+{
+  "status" : 404,
+  "field" : "session_id",
+  "error" : "unknown",
+  "docs" : ""
+}
+```
+
+__Meaning :__ The value provided in the `session_id` field could not be linked to any session in the database.
+
+__Soltuion :__ check the spelling of the session ID you're sending.
+
 [Back to top](https://github.com/jdr-tools/wiki/wiki/Accounts-API)
