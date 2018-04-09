@@ -43,3 +43,23 @@ Where `<field>` is the name of the field with a value already existing in the da
 __Meaning :__ You did give a value for a field that already exists for this field in the database.
 
 __Solution :__ Provide another value for this field.
+
+### Wrong format
+
+__Status :__ 400
+
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "<field>",
+  "error" : "pattern",
+  "docs" : "<documentation link>"
+}
+```
+
+Where `<field>` is the name of the field with a wrong format, and `<documentation link>` is the link to the specific documentation for the error.
+
+__Meaning :__ The field does not respect the regular expression it's meant to.
+
+_Solution :__ Provide a value respecting the regular expression in the field.
