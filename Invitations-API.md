@@ -46,7 +46,39 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 
 ### Invitation already pending
 
+__Status :__ 400
+
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "username",
+  "error" : "already_pending",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Invitations-API#invitation-already-pending"
+}
+```
+
+__Meaning :__ This username has already been invited in this campaign, and has not already accepted the invitation, therefore you can't spam him with new ones.
+
+__Solution :__ If you're the account that created the previous invitation, delete it, else wait for the person you wanted to invite to accept or deny the previous one.
+
 ### Invitation already accepted
+
+__Status :__ 400
+
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "username",
+  "error" : "already_accepted",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Invitations-API#invitation-already-accepted"
+}
+```
+
+__Meaning :__ This username has already been invited in this campaign, and has already accepted the invitation, therefore he's already in the campaign.
+
+__Solution :__ no need for a solution, just play.
 
 ## 403 errors
 
