@@ -291,3 +291,24 @@ __Meaning :__ You provided a unique identifier in the `session_id` that can't be
 __Solution :__ Check the spelling of the session identifier you gave as route parameter.
 
 [Back to top](https://github.com/jdr-tools/wiki/wiki/Accounts-API)
+
+# Update of own account
+
+1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Accounts-API#parameters-2)
+
+## Parameters
+
+| field name            | field type            | required | uniq |
+|-----------------------|-----------------------|----------|------|
+| username              | string                | no       | yes  |
+| email                 | string                | no       | yes  |
+| password              | string                | maybe    | no   |
+| password_confirmation | string                | no       | no   |
+| firstname             | string                | no       | no   |
+| lastname              | string                | no       | no   |
+| birthdate             | ISO-8601 UTC datetime | no       | no   |
+
+__Notes :__
+- Emails must respect the regular expression `/\A[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\z/`
+- Password confirmation must be identical to password
+- Password confirmation is required only if the password is given to be changed.
