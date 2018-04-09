@@ -231,3 +231,55 @@ __Meaning :__ You provided a unique identifier as URL parameter that does not be
 __Solution :__ Check the spelling of the account identifier you gave as route parameter.
 
 [Back to top](https://github.com/jdr-tools/wiki/wiki/Accounts-API)
+
+# Obtaining own account informations
+
+1. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example-2)
+2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#404-errors-1)
+
+## Example
+
+### Request
+```
+GET /accounts/own
+Headers : {
+  "Content-Type" : "application/json"
+}
+```
+
+### Response
+
+```
+Status : 200
+JSON Body : {
+  "account": {
+    "username": "Babausse",
+    "lastname": "Courtois",
+    "firstname": "Vincent",
+    "email": "courtois.vincent@outlook.com",
+    "birthdate": "1989-08-29T21:50:00+00:00",
+    "rights": []
+  }
+}
+```
+
+## 404 errors
+
+### session ID not found
+
+__Status :__ 404
+
+__Body :__
+```
+{
+  "status" : 404,
+  "field" : "session_id",
+  "error" : "unknown",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#session-id-not-found"
+}
+```
+__Meaning :__ You provided a unique identifier in the `session_id` that can't be linked to any session in the database.
+
+__Solution :__ Check the spelling of the session identifier you gave as route parameter.
+
+[Back to top](https://github.com/jdr-tools/wiki/wiki/Accounts-API)
