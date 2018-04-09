@@ -106,23 +106,11 @@ __Field :__ `email`
 
 ### Email with a wrong format
 
-__Status :__ 400
+__Field :__ 400
 
-__Body :__
-```
-{
-  "status" : 400,
-  "field" : "email",
-  "error" : "pattern",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#email-with-a-wrong-format"
-}
-```
+__Regex :__ `/\A[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\z/`
 
-__Meaning :__ The email is given in a wrong format.
-
-__Format :__ `/\A[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\z/`
-
-__Solution :__ Change the value given in the `email` field for one with the correct format, or contact us if you're giving a valid email address, but not corresponding to the given format.
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#wrong-format)
 
 ### Password confirmation not matching
 
