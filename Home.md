@@ -27,11 +27,11 @@
 
 ## Invitations API
 
-1. [Creation of an invitation](https://github.com/jdr-tools/wiki/wiki/Invitations-API#creation-of-an-invitation)
-  1.1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Invitations-API#parameters)
-  1.2. [Example](https://github.com/jdr-tools/wiki/wiki/Invitations-API#example)
-  1.3. [400 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#400-errors)
-  1.4. [403 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#403-errors)
+1. [Creation of an invitation](https://github.com/jdr-tools/wiki/wiki/Invitations-API#creation-of-an-invitation)  
+  1.1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Invitations-API#parameters)  
+  1.2. [Example](https://github.com/jdr-tools/wiki/wiki/Invitations-API#example)  
+  1.3. [400 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#400-errors)  
+  1.4. [403 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#403-errors)  
   1.5. [404 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#404-errors)
 
 ## Rights API
