@@ -123,3 +123,62 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 # Update of an invitation
 
 # Deletion of an invitation
+
+## Example
+
+### Request
+```
+DELETE /invitations/<invitation ID>
+Headers : {
+  "Content-Type" : "application/json"
+}
+```
+
+### Response
+```
+Status : 200
+JSON Body : {
+  "message" : "deleted"
+}
+```
+
+## 400 errors
+
+### Session ID not given
+
+__Field :__ `session_id`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
+
+## 403 errors
+
+### Not authorized deletion
+
+__Status :__ 403
+
+__Body :__
+```
+{
+  "status" : 403,
+  "field" : "session_id",
+  "error" : "not_authorized",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Invitations-API#not-authorized-deletion"
+```
+
+__Meaning :__ Only the person the invitation is issued to, and the person issuing it can delete. If you're seeing this message, you're neither of these two persons.
+
+__Solution :__ Get in touch with one of the two persons that can delete this invitation.
+
+## 404 errors
+
+### Campaign not found
+
+__Field :__ `campaign_id` (in the URL)
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
+### Session not found
+
+__Field :__ `session_id`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
