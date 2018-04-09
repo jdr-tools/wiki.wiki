@@ -237,6 +237,12 @@ __Solution :__ Check the spelling of the account identifier you gave as route pa
 1. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example-2)
 2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#404-errors-1)
 
+## Parameters
+
+| field name | field type | required | uniq |
+|------------|------------|----------|------|
+| session_id | string     | yes      | -    |
+
 ## Example
 
 ### Request
