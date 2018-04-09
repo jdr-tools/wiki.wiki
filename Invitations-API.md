@@ -129,7 +129,38 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 
 ## Example
 
+### Request
+```
+PUT /invitations/<invitation ID>
+Headers : {
+  "Content-Type" : "application/json"
+}
+JSON Body : {
+  "accepted" : "true"
+}
+```
+
+### Response
+```
+Status : 200
+JSON Body : {
+  "message" : "updated",
+  "item" : {
+    "campaign_id": "<campaign ID>",
+    "username" : "Babausse",
+    "session_id" : "<session ID>",
+    "accepted" : true
+  }
+}
+```
+
 ## 400 errors
+
+### Session ID not given
+
+__Field :__ `session_id`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
 
 ## 403 errors
 
