@@ -122,7 +122,54 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 
 # Update of an invitation
 
+1. [Example](https://github.com/jdr-tools/wiki/wiki/Invitations-API#example-1)
+2. [400 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#400-errors-1)
+3. [403 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#403-errors-1)
+4. [404 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#404-errors-1)
+
+## Example
+
+## 400 errors
+
+## 403 errors
+
+### Not authorized update
+
+__Status :__ 403
+
+__Body :__
+```
+{
+  "status" : 403,
+  "field" : "session_id",
+  "error" : "not_authorized",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Invitations-API#not-authorized-update"
+```
+
+__Meaning :__ Only the person the invitation is issued to can update it to be accepted. If you're seeing this message, you're not the one the invitation was destined to
+
+__Solution :__ Get in touch with the person the invitation is issued to
+
+## 404 errors
+
+### Campaign not found
+
+__Field :__ `campaign_id` (in the URL)
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
+### Session not found
+
+__Field :__ `session_id`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
 # Deletion of an invitation
+
+1. [Example](https://github.com/jdr-tools/wiki/wiki/Invitations-API#example-2)
+2. [400 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#400-errors-2)
+3. [403 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#403-errors-2)
+4. [404 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#404-errors-2)
 
 ## Example
 
@@ -165,7 +212,7 @@ __Body :__
   "docs" : "https://github.com/jdr-tools/wiki/wiki/Invitations-API#not-authorized-deletion"
 ```
 
-__Meaning :__ Only the person the invitation is issued to, and the person issuing it can delete. If you're seeing this message, you're neither of these two persons.
+__Meaning :__ Only the person the invitation is issued to, and the person issuing it can delete it. If you're seeing this message, you're neither of these two persons.
 
 __Solution :__ Get in touch with one of the two persons that can delete this invitation.
 
