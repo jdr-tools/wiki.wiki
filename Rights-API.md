@@ -9,6 +9,7 @@ __URL :__ `https://arkaan-gateway.herokuapp.com/rights`
 # Creation of an account
 
 1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Rights-API#parameters)
+1. [Example](https://github.com/jdr-tools/wiki/wiki/Rights-API#example)
 
 ## Parameters
 
@@ -17,3 +18,32 @@ __URL :__ `https://arkaan-gateway.herokuapp.com/rights`
 | slug        | string     | yes      | yes  |
 | category_id | string     | yes      | yes  |
 
+## Example
+
+### Request
+```
+POST /rights
+Headers : {
+  "Content-Type": "application/json"
+}
+JSON Body : {
+  "slug" : "valid_slug",
+  "category_id" : "<account ID>"
+}
+```
+
+### Response
+```
+Status : 201
+JSON Body : {
+  "message" : "created",
+  "item" : {
+    "id" : "<right ID>",
+    "slug" : "valid_slug",
+    "category" : {
+      "id" : "<category ID>",
+      "slug" : "category_slug",
+    }
+  }
+}
+```
