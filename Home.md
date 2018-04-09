@@ -9,6 +9,10 @@
   1.2. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example)  
   1.3. [400 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#bad-request-400-errors)
 
+2. [Getting account informations](https://github.com/jdr-tools/wiki/wiki/Accounts-API#obtaining-account-informations)  
+  2.1. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example-1)  
+  2.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#404-errors)
+
 ## Sessions API
 
 1. [Creation of a session](https://github.com/jdr-tools/wiki/wiki/Sessions-API#creation-of-a-session)  
