@@ -5,8 +5,9 @@ This service manages the rights (creation and deletion). Rights can usually only
 __URL :__ `https://arkaan-gateway.herokuapp.com/rights`
 
 1. [Creation of a right](https://github.com/jdr-tools/wiki/wiki/Rights-API#creation-of-a-right)
+1. [Deletion of a right](https://github.com/jdr-tools/wiki/wiki/Rights-API#deletion-of-a-right)
 
-# Creation of an account
+# Creation of an right
 
 1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Rights-API#parameters)
 2. [Example](https://github.com/jdr-tools/wiki/wiki/Rights-API#example)
@@ -94,7 +95,12 @@ __Field :__ `category_id`
 
 __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
+[Back to top](https://github.com/jdr-tools/wiki/wiki/Sessions-API)
+
 # Deletion of a right
+
+1. [Example](https://github.com/jdr-tools/wiki/wiki/Rights-API#example-1)
+2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Rights-API#404-errors-1)
 
 ## Example
 
@@ -121,3 +127,5 @@ JSON Body : {
 __Field :__ `right_id` (in the URL)
 
 __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
+[Back to top](https://github.com/jdr-tools/wiki/wiki/Sessions-API)
