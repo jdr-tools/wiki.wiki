@@ -354,7 +354,14 @@ JSON Body : {
 
 ## 400 errors
 
-### Missing parameter error
+1. [Missing password confirmation error](https://github.com/jdr-tools/wiki/wiki/Accounts-API#missing-password-confirmation-error)
+2. [Email already used](https://github.com/jdr-tools/wiki/wiki/Accounts-API#email-already-used-1)
+3. [Email with a wrong format](https://github.com/jdr-tools/wiki/wiki/Accounts-API#email-with-a-wrong-format-1)
+4. [Password confirmation not matching](https://github.com/jdr-tools/wiki/wiki/Accounts-API#password-confirmation-not-matching-1)
+5. [Username already used](https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-already-used-1)
+6. [Username too short](https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-too-short-1)
+
+### Missing password confirmation error
 
 __Status :__ 400
 
@@ -362,18 +369,100 @@ __Body :__
 ```
 {
   "status" : 400,
-  "field" : "<field>",
+  "field" : "password_confirmation",
   "error" : "required",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#missing-parameter-error"
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#missing-password-confirmation-error"
 }
 ```
 
-where `<field>` can either be :
-- `username`
-- `password`
-- `password_confirmation`
-- `email`
+__Meaning :__ You have not given the password confirmation when giving the password to change it.
 
-__Meaning :__ You have not given a mandatory parameter. See the parameters section for more details about the mandatory parameters.
+__Solution :__ Provide a value for the password confirmation if you want to change the password.
 
-__Solution :__ Provide a value for the missing parameter.
+### Email already used
+
+__Status :__ 400
+ 
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "email",
+  "error" : "uniq",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#email-already-used-1"
+}
+```
+
+__Meaning :__ The email is already used in our database.
+
+__Solution :__ Provide another email in the dedicated field.
+
+### Email with a wrong format
+
+__Status :__ 400
+
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "email",
+  "error" : "pattern",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#email-with-a-wrong-format-1"
+}
+```
+
+__Meaning :__ The email is given in a wrong format.
+
+__Format :__ `/\A[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\z/`
+
+__Solution :__ Change the value given in the `email` field for one with the correct format, or contact us if you're giving a valid email address, but not corresponding to the given format.
+
+### Password confirmation not matching
+
+__Status :__ 400
+
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "password_confirmation",
+  "error" : "confirmation",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#password-confirmation-not-matching-1"
+}
+```
+
+__Meaning :__ The `password_confirmation` field doesn't match the `password` field
+
+__Solution :__ Provide identical values for the `password` and `password_confirmation` fields
+
+### Username already used
+
+__Status :__ 400
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "username",
+  "error" : "uniq",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-already-used-1"
+}
+```
+__Meaning :__ The username is already used in our database.
+
+__Solution :__ Provide another username in the dedicated field.
+
+### Username too short
+
+__Status :__ 400
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "username",
+  "error" : "minlength",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-too-short-1"
+}
+```
+__Meaning :__ You gave a username chorter than 6 characters.
+
+__Solution :__ Provide a longer username in the dedicated field.
