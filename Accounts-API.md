@@ -134,7 +134,7 @@ __Solution :__ Provide identical values for the `password` and `password_confirm
 
 __Field :__ `username`
 
-__See :__ `https://github.com/jdr-tools/wiki/wiki/Errors-description#field-value-already-used`
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#field-value-already-used`)
 
 ### Username too short
 
@@ -142,7 +142,7 @@ __Field :__ `username`
 
 __Minlength :__ 6
 
-__See :__ `https://github.com/jdr-tools/wiki/wiki/Errors-description#minimum-length`
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#minimum-length)
 
 [Back to top](https://github.com/jdr-tools/wiki/wiki/Accounts-API)
 
