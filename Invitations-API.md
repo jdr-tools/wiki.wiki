@@ -84,6 +84,22 @@ __Solution :__ no need for a solution, just play.
 
 ### Not authorized creation
 
+__Status :__ 403
+
+__Body :__
+```
+{
+  "status" : 403,
+  "field" : "username",
+  "session_id" : "not_authorized"
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/Invitations-API#not-authorized-creation"
+}
+```
+
+__Meaning :__ You're trying to invite someone in a campaign you haven't created. Only the creator of a campaign can invite other people into it.
+
+__Solution :__ Contact the creator of the campaign so he can create the invitation for you.
+
 ## 404 errors
 
 ### Campaign not found
