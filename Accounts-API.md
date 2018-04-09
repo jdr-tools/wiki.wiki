@@ -61,7 +61,7 @@ JSON Body : {
     "firstname" : "Vincent",
     "lastname" : "Courtois",
     "birthdate" : "1989-08-29T21:50:00+00:00"
-    "rights": [(<right>)*]
+    "rights": []
   }
 }
 ```
@@ -313,3 +313,34 @@ __Notes :__
 - Emails must respect the regular expression `/\A[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\z/`
 - Password confirmation must be identical to password
 - Password confirmation is required only if the password is given to be changed.
+
+## Example
+
+### Request
+```
+PUT /accounts/<account ID>
+Headers : {
+  "Content-Type" : "application/json"
+}
+JSON Body : {
+  "username" : "Babaussine"
+  "firstname" : "Vince",
+}
+```
+
+### Response
+
+```
+Status : 200
+JSON Body : {
+  "message": "updated",
+  "account": {
+    "username" : "Babaussine"
+    "email" : "courtois.vincent@outlook.com",
+    "firstname" : "Vince",
+    "lastname" : "Courtois",
+    "birthdate" : "1989-08-29T21:50:00+00:00"
+    "rights": []
+  }
+}
+```
