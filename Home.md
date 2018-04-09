@@ -20,7 +20,8 @@
 
 4. [Update of own account](https://github.com/jdr-tools/wiki/wiki/Accounts-API#update-of-own-account)  
   4.1. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example-3)  
-  4.2. [400 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#400-errors-1)
+  4.2. [400 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#400-errors-1)  
+  4.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#404-errors-2)
 
 ## Sessions API
 
