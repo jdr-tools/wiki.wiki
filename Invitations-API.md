@@ -5,16 +5,16 @@ An invitation is issued to a player, by a player, to join a campaign already cre
 __URL :__ `https://arkaan-gateway.herokuapp.com/invitations`
 
 1. [Creation of an invitation](https://github.com/jdr-tools/wiki/wiki/Invitations-API#creation-of-an-invitation)
-1. [Update of an invitation](https://github.com/jdr-tools/wiki/wiki/Invitations-API#update-of-an-invitation)
-1. [Deletion of an invitation](https://github.com/jdr-tools/wiki/wiki/Invitations-API#deletion-of-an-invitation)
+2. [Update of an invitation](https://github.com/jdr-tools/wiki/wiki/Invitations-API#update-of-an-invitation)
+3. [Deletion of an invitation](https://github.com/jdr-tools/wiki/wiki/Invitations-API#deletion-of-an-invitation)
 
 # Creation of an invitation
 
 1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Invitations-API#parameters)
-1. [Example](https://github.com/jdr-tools/wiki/wiki/Invitations-API#example)
-1. [400 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#400-errors)
-1. [403 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#403-errors)
-1. [404 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#404-errors)
+2. [Example](https://github.com/jdr-tools/wiki/wiki/Invitations-API#example)
+3. [400 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#400-errors)
+4. [403 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#403-errors)
+5. [404 errors](https://github.com/jdr-tools/wiki/wiki/Invitations-API#404-errors)
 
 ## Parameters
 
