@@ -13,6 +13,11 @@
   2.1. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example-1)  
   2.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#404-errors)
 
+3. [Obtaining own account informations](https://github.com/jdr-tools/wiki/wiki/Accounts-API#obtaining-own-account-informations)  
+  3.1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Accounts-API#parameters-1)  
+  3.2. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example-2)  
+  3.3. [404 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#404-errors-1)
+
 ## Sessions API
 
 1. [Creation of a session](https://github.com/jdr-tools/wiki/wiki/Sessions-API#creation-of-a-session)  
