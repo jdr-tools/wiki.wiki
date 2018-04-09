@@ -68,6 +68,12 @@ JSON Body : {
 
 ## 400 errors
 
+1. [Missing parameter error](https://github.com/jdr-tools/wiki/wiki/Accounts-API#missing-parameter-error)
+2. [Email already used](https://github.com/jdr-tools/wiki/wiki/Accounts-API#email-already-used)
+3. [Email with a wrong format](https://github.com/jdr-tools/wiki/wiki/Accounts-API#password-confirmation-not-matching)
+4. [Username already used](https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-already-used)
+5. [Username too short](https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-too-short)
+
 ### Missing parameter error
 
 __Status :__ 400
