@@ -74,29 +74,29 @@ JSON Body : {
 4. [Username already used](https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-already-used)
 5. [Username too short](https://github.com/jdr-tools/wiki/wiki/Accounts-API#username-too-short)
 
-### Missing parameter error
+### Missing username
 
-__Status :__ 400
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
 
-__Body :__ 
-```
-{
-  "status" : 400,
-  "field" : "<field>",
-  "error" : "required",
-  "docs" : "https://github.com/jdr-tools/wiki/wiki/Accounts-API#missing-parameter-error"
-}
-```
+__Field :__ `username`
 
-where `<field>` can either be :
-- `username`
-- `password`
-- `password_confirmation`
-- `email`
+### Missing email
 
-__Meaning :__ You have not given a mandatory parameter. See the parameters section for more details about the mandatory parameters.
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
 
-__Solution :__ Provide a value for the missing parameter.
+__Field :__ `email`
+
+### Missing password
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
+
+__Field :__ `password`
+
+### Missing password confirmation
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
+
+__Field :__ `password_confirmation`
 
 ### Email already used
 
