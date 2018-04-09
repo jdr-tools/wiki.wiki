@@ -84,7 +84,7 @@ __Meaning :__ You gave a value to the field that is too short, this should be lo
 
 __Solution :__ Provide a longer value for the field.
 
-### Value not foundd
+### Value not found
 
 __Status :__ 400
 
