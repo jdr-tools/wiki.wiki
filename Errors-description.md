@@ -83,3 +83,23 @@ Where `<field>` is the name of the field being too short, and `<documentation li
 __Meaning :__ You gave a value to the field that is too short, this should be longer than the minimum length characters.
 
 __Solution :__ Provide a longer value for the field.
+
+### Value not foundd
+
+__Status :__ 400
+
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "<field>",
+  "error" : "unknown",
+  "docs" : "<documentation link>"
+}
+```
+
+Where `<field>` is the name of the field with a not found value, and `<documentation link>` is the link to the specific documentation for the error.
+
+__Meaning :__ The value you provided for the field could not be found in the database.
+
+__Solution :__ Check the spelling of the value you gave, or give another value for this field.
