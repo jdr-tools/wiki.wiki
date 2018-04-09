@@ -5,7 +5,7 @@ This service manages the rights (creation and deletion). Rights can usually only
 __URL :__ `https://arkaan-gateway.herokuapp.com/rights`
 
 1. [Creation of a right](https://github.com/jdr-tools/wiki/wiki/Rights-API#creation-of-a-right)
-1. [Deletion of a right](https://github.com/jdr-tools/wiki/wiki/Rights-API#deletion-of-a-right)
+2. [Deletion of a right](https://github.com/jdr-tools/wiki/wiki/Rights-API#deletion-of-a-right)
 
 # Creation of an right
 
