@@ -182,6 +182,9 @@ __Solution :__ Provide a longer username in the dedicated field.
 
 # Obtaining account informations
 
+1. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example-1)
+2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#404-errors-not-found)
+
 ## Example
 
 ### Request
@@ -226,3 +229,5 @@ __Body :__
 __Meaning :__ You provided a unique identifier as URL parameter that does not belong to any account in the database.
 
 __Solution :__ Check the spelling of the account identifier you gave as route parameter.
+
+[Back to top](https://github.com/jdr-tools/wiki/wiki/Accounts-API)
