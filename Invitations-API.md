@@ -1,0 +1,71 @@
+# Description
+
+An invitation is issued to a player, by a player, to join a campaign already created.
+
+__URL :__ `https://arkaan-gateway.herokuapp.com/invitations`
+
+1. [Creation of an invitation](https://github.com/jdr-tools/wiki/wiki/Invitations-API#creation-of-an-invitation)
+1. [Update of an invitation](https://github.com/jdr-tools/wiki/wiki/Invitations-API#update-of-an-invitation)
+1. [Deletion of an invitation](https://github.com/jdr-tools/wiki/wiki/Invitations-API#deletion-of-an-invitation)
+
+# Creation of an invitation
+
+## Parameters
+
+## Example
+
+### Request
+
+### Response
+
+## 400 errors
+
+### Session ID not given
+
+__Field :__ `session_id`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
+
+### Campaign ID not given
+
+__Field :__ `campaign_id`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
+
+### Username not given
+
+__Field :__ `username`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
+
+### Invitation already pending
+
+### Invitation already accepted
+
+## 403 errors
+
+### Not authorized creation
+
+## 404 errors
+
+### Campaign not found
+
+__Field :__ `campaign_id`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
+### Session not found
+
+__Field :__ `session_id`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
+### Username not found
+
+__Field :__ `username`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
+# Update of an invitation
+
+# Deletion of an invitation
