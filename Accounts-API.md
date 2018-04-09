@@ -296,6 +296,7 @@ __Solution :__ Check the spelling of the session identifier you gave as route pa
 # Update of own account
 
 1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Accounts-API#parameters-2)
+2. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example-3)
 
 ## Parameters
 
