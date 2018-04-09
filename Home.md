@@ -24,6 +24,17 @@
   4.2. [400 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#400-errors-1)  
   4.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#404-errors-2)
 
+## Rights API
+
+1. [Creation of a right](https://github.com/jdr-tools/wiki/wiki/Rights-API#creation-of-a-right)  
+  1.1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Rights-API#parameters)  
+  1.2. [Example](https://github.com/jdr-tools/wiki/wiki/Rights-API#example)  
+  1.3. [400 errors](https://github.com/jdr-tools/wiki/wiki/Rights-API#400-errors)  
+  1.4. [404 errors](https://github.com/jdr-tools/wiki/wiki/Rights-API#404-errors)  
+2. [Deletion of a right](https://github.com/jdr-tools/wiki/wiki/Rights-API#deletion-of-a-right)  
+  2.1. [Example](https://github.com/jdr-tools/wiki/wiki/Rights-API#example-1)  
+  2.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Rights-API#404-errors-1)
+
 ## Sessions API
 
 1. [Creation of a session](https://github.com/jdr-tools/wiki/wiki/Sessions-API#creation-of-a-session)  
