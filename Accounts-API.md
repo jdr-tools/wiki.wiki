@@ -234,8 +234,9 @@ __Solution :__ Check the spelling of the account identifier you gave as route pa
 
 # Obtaining own account informations
 
-1. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example-2)
-2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#404-errors-1)
+1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Accounts-API#parameters-1)
+2. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example-2)
+3. [404 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#404-errors-1)
 
 ## Parameters
 
