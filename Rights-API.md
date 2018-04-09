@@ -93,3 +93,31 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 __Field :__ `category_id`
 
 __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
+# Deletion of a right
+
+## Example
+
+### Request
+```
+DELETE /rights/<right ID>
+Headers : {
+  "Content-Type" : "application/json"
+}
+```
+
+### Response
+```
+Status : 200
+JSON Body : {
+  "message" : "deleted"
+}
+```
+
+## 404 errors
+
+### Right ID not found
+
+__Field :__ `right_id` (in the URL)
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
