@@ -93,7 +93,7 @@ __Status :__ 404
 __Body :__
 ```
 {
-  "status" : 400,
+  "status" : 404,
   "field" : "<field>",
   "error" : "unknown",
   "docs" : "<documentation link>"
