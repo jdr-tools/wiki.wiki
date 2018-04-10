@@ -4,6 +4,13 @@
 
 ## Parameters
 
+| field name  | field type       | required | uniq | default |
+|-------------|------------------|----------|------|---------|
+| title       | string           | yes      | yes  | -       |
+| description | string           | no       | no   | -       |
+| is_private  | boolean          | no       | no   | true    |
+| tags        | array of strings | no       | no   | []      |
+
 ## Example
 
 ### Request
