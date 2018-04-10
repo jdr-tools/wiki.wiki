@@ -64,15 +64,39 @@ JSON Body : {
 
 ### Title not given
 
+__Field :__ `title`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
+
 ### Title too short
+
+__Field :__ `title`
+
+__Minlength :__ 4
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#minimum-length)
 
 ### Title not uniq for this user
 
+__Field :__ `title`
+
+__Note :__ The unicity is needed for each user, two users can create two campaigns with the same name.
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#field-value-already-used)
+
 ### Session ID not given
+
+__Field :__ `session_id`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
 
 ## 404 errors
 
 ### Session ID not found
+
+__Field :__ `session_id`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
 # Getting campaigns list
 
