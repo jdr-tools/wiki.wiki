@@ -1,5 +1,9 @@
 # Description
 
+This service is among the most important ones and manages anything regarding campaign. A campaign is a set of games you play between friends on the same subject, and usually the same game.
+
+__URL :__ `https://arkaan-gateway.herokuapp.com/campaigns`
+
 1. [Creation of a campaign](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#creation-of-a-campaign)
 2. [Getting campaigns list](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#getting-campaigns-list)
 3. [Getting a campaign](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#getting-a-campaign)
@@ -21,14 +25,54 @@
 | description | string           | no       | no   | -       |
 | is_private  | boolean          | no       | no   | true    |
 | tags        | array of strings | no       | no   | [ ]     |
+| session_id  | string           | yes      | no   | -       |
 
 ## Example
 
 ### Request
+```
+POST /campaigns
+Headers : {
+  "Content-Type" : "application/json"
+}
+JSON Body : {
+  "title" : "My superb title",
+  "description" : "A longer description",
+  "is_private" : true,
+  "tags" : ["first_tag", "second tag"],
+  "session_id" : "<session ID>"
+}
+```
 
 ### Response
+```
+Status : 201
+JSON Body : {
+  "id" : "<campaign ID>",
+  "title" : "My superb title",
+  "description" : "A longer description",
+  "is_private" : true,
+  "tags" : ["first_tag", "second tag"],
+  "creator" : {
+    "id" : "<my account ID>",
+    "username" : "Babausse",
+  }
+}
+```
 
 ## 400 errors
+
+### Title not given
+
+### Title too short
+
+### Title not uniq for this user
+
+### Session ID not given
+
+## 404 errors
+
+### Session ID not found
 
 # Getting campaigns list
 
