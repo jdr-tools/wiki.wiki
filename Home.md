@@ -1,6 +1,7 @@
 # Arkaan
 
 [Accounts API](https://github.com/jdr-tools/wiki/wiki#accounts-api)  
+[Categories API](https://github.com/jdr-tools/wiki/wiki/Categories-API)  
 [Invitations API](https://github.com/jdr-tools/wiki/wiki#invitations-api)  
 [Rights API](https://github.com/jdr-tools/wiki/wiki#rights-api)  
 [Services API](https://github.com/jdr-tools/wiki/wiki#services-api)  
@@ -25,6 +26,20 @@
   4.1. [Example](https://github.com/jdr-tools/wiki/wiki/Accounts-API#example-3)  
   4.2. [400 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#400-errors-1)  
   4.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#404-errors-2)
+
+## Categories API
+
+1. [Creation of a category](https://github.com/jdr-tools/wiki/wiki/Categories-API#creation-of-a-category)  
+  1.1. [Example](https://github.com/jdr-tools/wiki/wiki/Categories-API#example)  
+  1.2. [400 errors](https://github.com/jdr-tools/wiki/wiki/Categories-API#400-errors)
+
+2. [Getting a category](https://github.com/jdr-tools/wiki/wiki/Categories-API#getting-a-category)  
+  2.1. [Example](https://github.com/jdr-tools/wiki/wiki/Categories-API#example-1)  
+  2.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Categories-API#404-errors)
+
+3. [Deletion of a category](https://github.com/jdr-tools/wiki/wiki/Categories-API#deletion of-a-category)  
+  3.1. [Example](https://github.com/jdr-tools/wiki/wiki/Categories-API#example-2)  
+  3.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Categories-API#404-errors-1)
 
 ## Invitations API
 
