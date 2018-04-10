@@ -54,7 +54,23 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 ## Example
 
 ### Request
+```
+DELETE /categories/<category ID>
+Headers : {
+  "Content-Type" : "application/json"
+}
+```
 
 ### Response
+```
+Status : 200
+JSON Body : {
+  "message" : "deleted"
+}
+```
 
 ## 404 errors
+
+__Field :__ `category_id` in the URL
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
