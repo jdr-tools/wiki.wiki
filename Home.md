@@ -27,6 +27,34 @@
   4.2. [400 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#400-errors-1)  
   4.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Accounts-API#404-errors-2)
 
+## Campaigns API
+
+1. [Creation of a campaign](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#creation-of-a-campaign)  
+  1.1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#parameters)  
+  1.2. [Example](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#example)  
+  1.3. [400 errors](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#400-errors)
+
+2. [Getting campaigns list](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#getting-campaigns-list)  
+  2.1. [Example](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#example-1)  
+
+3. [Getting a campaign](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#getting-a-campaign)  
+  3.1. [Example](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#example-2)  
+  3.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#404-errors)
+
+4. [Getting campaign invitations](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#getting-campaign-invitations)  
+  4.1. [Example](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#example-3)  
+  4.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#404-errors-1)  
+
+5. [Update of a campaign](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#update-of-a-campaign)  
+  5.1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#parameters-1)  
+  5.2. [Example](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#example-4)  
+  5.2. [400 errors](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#400-errors-1)  
+  5.4. [404 errors](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#404-errors-2)  
+
+6. [Deletion of a campaign](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#deletion-of-a-campaign)  
+  6.1. [Example](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#example-5)  
+  6.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#404-errors-3)
+
 ## Categories API
 
 1. [Creation of a category](https://github.com/jdr-tools/wiki/wiki/Categories-API#creation-of-a-category)  
