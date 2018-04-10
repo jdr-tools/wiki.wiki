@@ -59,6 +59,8 @@ __Pattern :__ `/\A[a-z]+(_[a-z]+)*\z/`
 
 __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#field-value-already-used)
 
+[Back to top](https://github.com/jdr-tools/wiki/wiki/Categories-API)
+
 # Getting a category
 
 ## Example
@@ -94,6 +96,8 @@ __Field :__ `category_id` in the URL
 
 __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
+[Back to top](https://github.com/jdr-tools/wiki/wiki/Categories-API)
+
 # Deletion of a category
 
 ## Example
@@ -119,3 +123,5 @@ JSON Body : {
 __Field :__ `category_id` in the URL
 
 __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
+[Back to top](https://github.com/jdr-tools/wiki/wiki/Categories-API)
