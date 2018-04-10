@@ -9,7 +9,7 @@
 | title       | string           | yes      | yes  | -       |
 | description | string           | no       | no   | -       |
 | is_private  | boolean          | no       | no   | true    |
-| tags        | array of strings | no       | no   | []      |
+| tags        | array of strings | no       | no   | [ ]     |
 
 ## Example
 
