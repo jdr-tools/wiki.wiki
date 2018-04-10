@@ -2,6 +2,10 @@
 
 # Creation of a campaign
 
+1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#parameters)
+1. [Example](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#example)
+1. [400 errors](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#400-errors)
+
 ## Parameters
 
 | field name  | field type       | required | uniq | default |
