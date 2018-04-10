@@ -30,6 +30,16 @@
 
 ## 404 errors
 
+# Getting campaign invitations
+
+## Example
+
+### Request
+
+### Response
+
+## 404 errors
+
 ### campaign ID not found
 
 # Update of a campaign
