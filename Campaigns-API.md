@@ -48,14 +48,17 @@ JSON Body : {
 ```
 Status : 201
 JSON Body : {
-  "id" : "<campaign ID>",
-  "title" : "My superb title",
-  "description" : "A longer description",
-  "is_private" : true,
-  "tags" : ["first_tag", "second tag"],
-  "creator" : {
-    "id" : "<my account ID>",
-    "username" : "Babausse",
+  "message" : "created",
+  "item" : {
+    "id" : "<campaign ID>",
+    "title" : "My superb title",
+    "description" : "A longer description",
+    "is_private" : true,
+    "tags" : ["first_tag", "second tag"],
+    "creator" : {
+      "id" : "<my account ID>",
+      "username" : "Babausse",
+    }
   }
 }
 ```
@@ -103,16 +106,61 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 ## Example
 
 ### Request
+```
+GET /campaigns
+Headers : {
+  "Content-Type" : "application/json"
+}
+```
 
 ### Response
+```
+Status 200
+JSON Body : {
+  "count" : 1,
+  "items" : [
+    {
+      "id" : "<campaign ID>",
+      "title" : "My superb title",
+      "description" : "A longer description",
+      "is_private" : true,
+      "tags" : ["first_tag", "second tag"],
+      "creator" : {
+        "id" : "<my account ID>",
+        "username" : "Babausse",
+      }
+    }
+  ]
+}
+```
 
 # Getting a campaign
 
 ## Example
 
 ### Request
+```
+GET /campaigns/<campaign_id>
+Headers : {
+  "Content-Type" : "application/json"
+}
+```
 
 ### Response
+```
+Status : 200
+JSON Body : {
+  "id" : "<campaign ID>",
+  "title" : "My superb title",
+  "description" : "A longer description",
+  "is_private" : true,
+  "tags" : ["first_tag", "second tag"],
+  "creator" : {
+    "id" : "<my account ID>",
+    "username" : "Babausse",
+  }
+}
+```
 
 ## 404 errors
 
@@ -127,8 +175,39 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 ## Example
 
 ### Request
+```
+GET /campaigns/<campaign_id>/invitations
+Headers : {
+  "Content-Type" : "application/json"
+}
+```
 
 ### Response
+```
+Status : 200
+JSON Body : {
+  "accepted" : {
+    "count" : 1,
+    "items" : [
+      {
+        "id" : "<accepted invitation ID>",
+        "creator" : "Babausse",
+        "username" : "Drazhel"
+      }
+    ]
+  },
+  "pending" : {
+    "count" : 1,
+    "items" : [
+      {
+        "id" : "<pendinginvitation ID>",
+        "creator" : "Babausse",
+        "username" : "Dimeone"
+      }
+    ]
+  }
+}
+```
 
 ## 404 errors
 
