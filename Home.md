@@ -1,7 +1,7 @@
 # Arkaan
 
 [Accounts API](https://github.com/jdr-tools/wiki/wiki#accounts-api)  
-[Categories API](https://github.com/jdr-tools/wiki/wiki/Categories-API)  
+[Categories API](https://github.com/jdr-tools/wiki/wiki#categories-api)  
 [Invitations API](https://github.com/jdr-tools/wiki/wiki#invitations-api)  
 [Rights API](https://github.com/jdr-tools/wiki/wiki#rights-api)  
 [Services API](https://github.com/jdr-tools/wiki/wiki#services-api)  
