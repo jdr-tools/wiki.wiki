@@ -44,6 +44,8 @@
 
 # Update of a campaign
 
+## Parameters
+
 ## Example
 
 ### Request
