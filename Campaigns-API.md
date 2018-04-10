@@ -142,6 +142,13 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 
 ## Parameters
 
+| field name  | field type       | required | uniq |
+|-------------|------------------|----------|------|
+| title       | string           | no       | yes  |
+| description | string           | no       | no   |
+| is_private  | boolean          | no       | no   |
+| tags        | array of strings | no       | no   |
+
 ## Example
 
 ### Request
@@ -149,6 +156,22 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 ### Response
 
 ## 400 errors
+
+### Title too short
+
+__Field :__ `title`
+
+__Minlength :__ 4
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#minimum-length)
+
+### Title not uniq for this user
+
+__Field :__ `title`
+
+__Note :__ The unicity is needed for each user, two users can create two campaigns with the same name.
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#field-value-already-used)
 
 ## 404 errors
 
