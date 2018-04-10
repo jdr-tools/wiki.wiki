@@ -116,6 +116,12 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 
 ## 404 errors
 
+### campaign ID not found
+
+__Field :__ `campaign_id` (in the URL)
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
 # Getting campaign invitations
 
 ## Example
@@ -127,6 +133,10 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 ## 404 errors
 
 ### campaign ID not found
+
+__Field :__ `campaign_id` (in the URL)
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
 # Update of a campaign
 
@@ -144,6 +154,10 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 
 ### campaign ID not found
 
+__Field :__ `campaign_id` (in the URL)
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
 # Deletion of a campaign
 
 ## Example
@@ -155,3 +169,7 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 ## 404 errors
 
 ### campaign ID not found
+
+__Field :__ `campaign_id` (in the URL)
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
