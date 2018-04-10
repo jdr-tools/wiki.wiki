@@ -43,6 +43,12 @@ JSON Body : {
 
 ## 404 errors
 
+### Category ID not found
+
+__Field :__ `category_id` in the URL
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
 # Deletion of a category
 
 ## Example
