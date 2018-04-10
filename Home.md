@@ -37,7 +37,7 @@
   2.1. [Example](https://github.com/jdr-tools/wiki/wiki/Categories-API#example-1)  
   2.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Categories-API#404-errors)
 
-3. [Deletion of a category](https://github.com/jdr-tools/wiki/wiki/Categories-API#deletion of-a-category)  
+3. [Deletion of a category](https://github.com/jdr-tools/wiki/wiki/Categories-API#deletion-of-a-category)  
   3.1. [Example](https://github.com/jdr-tools/wiki/wiki/Categories-API#example-2)  
   3.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Categories-API#404-errors-1)
 
