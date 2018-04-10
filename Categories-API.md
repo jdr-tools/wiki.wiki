@@ -9,10 +9,55 @@ __URL :__ `https://arkaan-gateway.herokuapp.com/categories`
 ## Example
 
 ### Request
+```
+POST /categories
+Headers : {
+  "Content-Type" : "application/json"
+}
+JSON Body : {
+  "slug" : "example_category"
+}
+```
 
 ### Response
+```
+Status 201
+JSON Body : {
+  "message" : "created"
+  "id" : "<category ID>",
+  "slug" : "example_category"
+}
+```
 
 ## 400 errors
+
+### Slug not given
+
+__Field :__ `slug`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
+
+### Slug too short
+
+__Field :__ `slug`
+
+__Minlength :__ 4
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#minimum-length)
+
+### Slug with wrong format
+
+__Field :__ `slug`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#wrong-format)
+
+### Slug already taken
+
+__Field :__ `slug`
+
+__Pattern :__ `/\A[a-z]+(_[a-z]+)*\z/`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#field-value-already-used)
 
 # Getting a category
 
