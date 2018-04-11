@@ -85,12 +85,14 @@
   3.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Groups-API#404-errors)
 
 4. [Updating group rights](https://github.com/jdr-tools/wiki/wiki/Groups-API#updating-group-rights)  
-  4.1. [Example](https://github.com/jdr-tools/wiki/wiki/Groups-API#example-3)  
-  4.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Groups-API#404-errors-1)
+  4.1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Groups-API#parameters-1)  
+  4.2. [Example](https://github.com/jdr-tools/wiki/wiki/Groups-API#example-3)  
+  4.3. [404 errors](https://github.com/jdr-tools/wiki/wiki/Groups-API#404-errors-1)
 
 5. [Updating group routes](https://github.com/jdr-tools/wiki/wiki/Groups-API#updating-group-routes)  
-  5.1. [Example](https://github.com/jdr-tools/wiki/wiki/Groups-API#example-4)  
-  5.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Groups-API#404-errors-2)
+  5.1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Groups-API#parameters-2)  
+  5.2. [Example](https://github.com/jdr-tools/wiki/wiki/Groups-API#example-4)  
+  5.3. [404 errors](https://github.com/jdr-tools/wiki/wiki/Groups-API#404-errors-2)
 
 6. [Deletion of a group](https://github.com/jdr-tools/wiki/wiki/Groups-API#deletion-of-a-group)  
   6.1. [Example](https://github.com/jdr-tools/wiki/wiki/Groups-API#example-5)  
