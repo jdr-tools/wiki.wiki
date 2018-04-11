@@ -11,7 +11,6 @@ __URL :__ `https://arkaan-gateway.herokuapp.com/groups`
 | field name | field type | required | uniq |
 |------------|------------|----------|------|
 | slug       | string     | yes      | yes  |
-| session_id
 
 ## Example
 
