@@ -69,6 +69,32 @@
   3.1. [Example](https://github.com/jdr-tools/wiki/wiki/Categories-API#example-2)  
   3.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Categories-API#404-errors-1)
 
+## Groups API
+
+1. Creation of a group  
+  1.1. Parameters  
+  1.2. Example  
+  1.3. 400 errors
+
+2. Getting groups list  
+  2.1. Example
+
+3. Getting group informations  
+  3.1. Example  
+  3.2. 404 errors
+
+4. Getting group rights  
+  4.1. Example  
+  4.2. 404 errors
+
+5. Getting group routes  
+  5.1. Example  
+  5.2. 404 errors
+
+6. Deletion of a group  
+  6.1. Example  
+  6.2. 404 errors
+
 ## Invitations API
 
 1. [Creation of an invitation](https://github.com/jdr-tools/wiki/wiki/Invitations-API#creation-of-an-invitation)  
