@@ -87,6 +87,10 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 
 ### Group ID not found
 
+__Field :__ `group_id` (in the URL)
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
 # Getting group rights
 
 ## Example
@@ -98,6 +102,10 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 ## 404 errors
 
 ### Group ID not found
+
+__Field :__ `group_id` (in the URL)
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
 # Getting group routes
 
@@ -111,6 +119,10 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 
 ### Group ID not found
 
+__Field :__ `group_id` (in the URL)
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
 # Deletion of a group
 
 ## Example
@@ -122,3 +134,7 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 ## 404 errors
 
 ### Group ID not found
+
+__Field :__ `group_id` (in the URL)
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
