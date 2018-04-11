@@ -171,6 +171,12 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 
 # updating group routes
 
+## Parameters
+
+| field name | field type       | required | uniq |
+|------------|------------------|----------|------|
+| routes     | array of strings | no       | no   |
+
 ## Example
 
 ### Request
