@@ -74,7 +74,7 @@
 
 1. [Creation of a group  ](https://github.com/jdr-tools/wiki/wiki/Groups-API#creation-of-a-group)  
   1.1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Groups-API#parameters)  
-  1.2. [Example(https://github.com/jdr-tools/wiki/wiki/Groups-API#example)  
+  1.2. [Example](https://github.com/jdr-tools/wiki/wiki/Groups-API#example)  
   1.3. [400 errors](https://github.com/jdr-tools/wiki/wiki/Groups-API#400-errors)
 
 2. [Getting groups list](https://github.com/jdr-tools/wiki/wiki/Groups-API#getting-groups-list)  
