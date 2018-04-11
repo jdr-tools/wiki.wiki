@@ -71,29 +71,29 @@
 
 ## Groups API
 
-1. Creation of a group  
-  1.1. Parameters  
-  1.2. Example  
-  1.3. 400 errors
+1. [Creation of a group  ](https://github.com/jdr-tools/wiki/wiki/Groups-API#creation-of-a-group)  
+  1.1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Groups-API#parameters)  
+  1.2. [Example(https://github.com/jdr-tools/wiki/wiki/Groups-API#example)  
+  1.3. [400 errors](https://github.com/jdr-tools/wiki/wiki/Groups-API#400-errors)
 
-2. Getting groups list  
-  2.1. Example
+2. [Getting groups list](https://github.com/jdr-tools/wiki/wiki/Groups-API#getting-groups-list)  
+  2.1. [Example](https://github.com/jdr-tools/wiki/wiki/Groups-API#example-1)
 
-3. Getting group informations  
-  3.1. Example  
-  3.2. 404 errors
+3. [Getting group informations](https://github.com/jdr-tools/wiki/wiki/Groups-API#getting-group-informations)  
+  3.1. [Example](https://github.com/jdr-tools/wiki/wiki/Groups-API#example-2)  
+  3.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Groups-API#404-errors)
 
-4. Getting group rights  
-  4.1. Example  
-  4.2. 404 errors
+4. [Getting group rights](https://github.com/jdr-tools/wiki/wiki/Groups-API#getting-group-rights)  
+  4.1. [Example](https://github.com/jdr-tools/wiki/wiki/Groups-API#example-3)  
+  4.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Groups-API#404-errors-1)
 
-5. Getting group routes  
-  5.1. Example  
-  5.2. 404 errors
+5. [Getting group routes](https://github.com/jdr-tools/wiki/wiki/Groups-API#getting-group-routes)  
+  5.1. [Example](https://github.com/jdr-tools/wiki/wiki/Groups-API#example-4)  
+  5.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Groups-API#404-errors-2)
 
-6. Deletion of a group  
-  6.1. Example  
-  6.2. 404 errors
+6. [Deletion of a group](https://github.com/jdr-tools/wiki/wiki/Groups-API#deletion-of-a-group)  
+  6.1. [Example](https://github.com/jdr-tools/wiki/wiki/Groups-API#example-5)  
+  6.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Groups-API#404-errors-3)
 
 ## Invitations API
 
