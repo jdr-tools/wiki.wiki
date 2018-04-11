@@ -84,11 +84,11 @@
   3.1. [Example](https://github.com/jdr-tools/wiki/wiki/Groups-API#example-2)  
   3.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Groups-API#404-errors)
 
-4. [Getting group rights](https://github.com/jdr-tools/wiki/wiki/Groups-API#getting-group-rights)  
+4. [Updating group rights](https://github.com/jdr-tools/wiki/wiki/Groups-API#updating-group-rights)  
   4.1. [Example](https://github.com/jdr-tools/wiki/wiki/Groups-API#example-3)  
   4.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Groups-API#404-errors-1)
 
-5. [Getting group routes](https://github.com/jdr-tools/wiki/wiki/Groups-API#getting-group-routes)  
+5. [Updating group routes](https://github.com/jdr-tools/wiki/wiki/Groups-API#updating-group-routes)  
   5.1. [Example](https://github.com/jdr-tools/wiki/wiki/Groups-API#example-4)  
   5.2. [404 errors](https://github.com/jdr-tools/wiki/wiki/Groups-API#404-errors-2)
 
