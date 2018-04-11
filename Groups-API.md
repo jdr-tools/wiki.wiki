@@ -72,16 +72,47 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 ## Example
 
 ### Request
+```
+GET /groups
+Headers : {
+  "Content-Type" : "application/json"
+}
+```
 
 ### Response
+```
+Status : 200
+JSON Body : {
+  "count" : 1,
+  "items" : [
+    {
+      "id" : "<group ID>",
+      "slug" : "example_group"
+    }
+  ]
+}
+```
 
 # Getting group informations
 
 ## Example
 
 ### Request
+```
+GET /groups/<group ID>
+Headers : {
+  "Content-Type" : "application/json"
+}
+```
 
 ### Response
+```
+Status : 200
+JSON Body : {
+  "id" : "<group ID>",
+  "slug" : "example_group"
+}
+```
 
 ## 404 errors
 
@@ -91,13 +122,44 @@ __Field :__ `group_id` (in the URL)
 
 __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
-# Getting group rights
+# updating group rights
+
+## Parameters
+
+| field name | field type       | required | uniq |
+|------------|------------------|----------|------|
+| rights     | array of strings | no       | no   |
 
 ## Example
 
 ### Request
+```
+PATCH /groups/<groups ID>
+Headers : {
+  "Content-Type" : "application/json"
+}
+JSON Body : {
+  "rights" : ["<right ID>"]
+}
+```
 
 ### Response
+```
+Status : 200
+JSON Body : {
+  "message" : "updated",
+  "item" : {
+    "id" : "<group ID>",
+    "slug" : "example_group",
+    "rights" : [
+      {
+        "id" : "<right ID">
+        "slug" : "example_right"
+      }
+    ]
+  }
+}
+```
 
 ## 404 errors
 
@@ -107,13 +169,39 @@ __Field :__ `group_id` (in the URL)
 
 __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
-# Getting group routes
+# updating group routes
 
 ## Example
 
 ### Request
+```
+PATCH /groups/<group ID>/routes
+Headers : {
+  "Content-Type" : "application/json"
+}
+JSON Body : {
+  "routes" : ["<route ID>"]
+}
+```
 
 ### Response
+```
+Status : 200
+JSON Body : {
+  "message" : "updated",
+  "item" : {
+    "id" : "<group ID>",
+    "slug" : "example_group",
+    "routes" : [
+      {
+        "id" : "<route ID">
+        "verb" : "patch",
+        "path" : "/groups/:id/routes"
+      }
+    ]
+  }
+}
+```
 
 ## 404 errors
 
@@ -128,8 +216,20 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 ## Example
 
 ### Request
+```
+DELETE /<group ID>
+Headers : {
+  "Content-Type" : "application/json"
+}
+```
 
 ### Response
+```
+Status : 200
+JSON Body : {
+  "message" : "deleted"
+}
+```
 
 ## 404 errors
 
