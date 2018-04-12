@@ -6,9 +6,15 @@ These errors are common to every request made on the gateway used to access the 
 
 ### Application key not given
 
-### Gateway token not given
+__Field :__ `app_key`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
 
 ### Session ID not given
+
+__Field :__ `app_key`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#missing-parameter)
 
 ### Inactive service
 
@@ -25,7 +31,5 @@ These errors are common to every request made on the gateway used to access the 
 ## 404 errors
 
 ### Application key not found
-
-### Gateway token not found
 
 ### Session ID not found
