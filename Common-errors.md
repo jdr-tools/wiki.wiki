@@ -12,7 +12,9 @@
 
 ### No instance available
 
-## 401 errors
+## 403 errors
+
+### Application not premium
 
 ### Unauthorized session
 
