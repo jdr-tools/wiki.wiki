@@ -18,6 +18,18 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 
 ### Inactive service
 
+__Status :__ 400
+
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "service",
+  "error" : "inactive",
+  "docs" : 
+}
+```
+
 ### Inactive route
 
 ### No instance available
@@ -32,4 +44,12 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 
 ### Application key not found
 
+__Field :__ `app_key`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+
 ### Session ID not found
+
+__Field :__ `session_id`
+
+__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
