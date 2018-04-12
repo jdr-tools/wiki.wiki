@@ -26,11 +26,31 @@ __Body :__
   "status" : 400,
   "field" : "service",
   "error" : "inactive",
-  "docs" : 
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/gateway-errors#inactive-service"
 }
 ```
 
+__Meaning :__ The service you're trying to make a request on has been marked inactive, and therefore cannot be reached right now.
+
+__Solution :__ Contact us for more informations on the problem, or wait a short amount of time before issuing again the same request.
+
 ### Inactive route
+
+__Status :__ 400
+
+__Body :__
+```
+{
+  "status" : 400,
+  "field" : "service",
+  "error" : "inactive",
+  "docs" : "https://github.com/jdr-tools/wiki/wiki/gateway-errors#inactive-route"
+}
+```
+
+__Meaning :__ The route you're trying to make a request on has been marked inactive, and therefore cannot be reached right now.
+
+__Solution :__ Contact us for more informations on the problem, or wait a short amount of time before issuing again the same request.
 
 ### No instance available
 
