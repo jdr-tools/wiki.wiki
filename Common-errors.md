@@ -1,3 +1,7 @@
+# Common errors
+
+These errors are common to every request made on the gateway used to access the services. If you make a request on the API, you could encounter any of these ones.
+
 ## 400 errors
 
 ### Application key not given
