@@ -13,8 +13,10 @@ __Note :__ All the routes on this service are premium, and can only be used by p
 # Creation of a session
 
 1. [Example](https://github.com/jdr-tools/wiki/wiki/Sessions-API#example)
-2. [403 errors](https://github.com/jdr-tools/wiki/wiki/Sessions-API#403-errors-forbidden)
-3. [404 errors](https://github.com/jdr-tools/wiki/wiki/Sessions-API#404-errors-not-found)
+2. [403 errors](https://github.com/jdr-tools/wiki/wiki/Sessions-API#403-errors)
+3. [404 errors](https://github.com/jdr-tools/wiki/wiki/Sessions-API#404-errors)
+
+## Parameters
 
 ## Example
 
@@ -46,7 +48,13 @@ JSON Body : {
 - The date of creation is an UTC date formatted as an ISO-8601 date.
 - The token is unique for this session and will be used in other requests.
 
-## 403 errors (Forbidden)
+## 400 errors
+
+### Username not given
+
+### Password not given
+
+## 403 errors
 
 ### Password not matching
 
@@ -65,7 +73,7 @@ __Meaning :__ the string you provided in the `password` field seem to not be the
 
 __Solution :__ Prompt the user to enter another password and make a new request.
 
-## 404 errors (Not Found)
+## 404 errors
 
 ### Account not found
 
