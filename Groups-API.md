@@ -171,7 +171,7 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 
 ### Right ID not found
 
-__Note :__ This error can apply to any right ID given in the parameter's value. The ID in error can be found in the `data` field of the response.
+__Note :__ This error can apply to any right ID given in the parameter's value.
 
 __Field :__ `right_id` (any value of the array)
 
@@ -227,7 +227,7 @@ __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-descript
 
 ### Route ID not found
 
-__Note :__ This error can apply to any route ID given in the parameter's value. The ID in error can be found in the `data` field of the response.
+__Note :__ This error can apply to any route ID given in the parameter's value.
 
 __Field :__ `route_id` (any value of the array)
 
