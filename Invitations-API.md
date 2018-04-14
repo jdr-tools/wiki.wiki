@@ -185,9 +185,9 @@ __Solution :__ Get in touch with the person the invitation is issued to
 
 ## 404 errors
 
-### Campaign not found
+### Invitation not found
 
-__Field :__ `campaign_id` (in the URL)
+__Field :__ `invitation_id` (in the URL)
 
 __See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
