@@ -66,7 +66,7 @@ __Solution :__ Contact us for more informations on the problem, or wait a short 
 
 __Field :__ `app_key`
 
-__See :__ [Generic error](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
+__See :__ [Generic erro](https://github.com/jdr-tools/wiki/wiki/Errors-description#value-not-found)
 
 ### Session ID not found
 
