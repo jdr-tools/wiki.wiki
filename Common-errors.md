@@ -42,7 +42,7 @@ __Body :__
 ```
 {
   "status" : 400,
-  "field" : "service",
+  "field" : "route",
   "error" : "inactive",
   "docs" : "https://github.com/jdr-tools/wiki/wiki/gateway-errors#inactive-route"
 }
