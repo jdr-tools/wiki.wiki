@@ -146,8 +146,10 @@ This route is used to obtain informations about a specific campaign. To be autho
 - You have an invitation not yet accepted in this campaign (`accepted` is false in the invitation)
 - You have an accepted invitation in the campaign (`accepted` is true)
 
-1. Parameters
-2. 
+1. [Parameters](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#parameters-1)
+2. [400 errors](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#400-errors-1)
+3. [403 errors](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#403-errors)
+4. [404 errors](https://github.com/jdr-tools/wiki/wiki/Campaigns-API#404-errors-1)
 
 ## Parameters
 
