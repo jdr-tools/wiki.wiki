@@ -136,6 +136,22 @@ JSON Body : {
 
 # Getting a campaign
 
+__Verb :__ `GET`
+
+__URL :__ `/:id`
+
+This route is used to obtain informations about a specific campaign. To be authorized to access informations about a campaign, you need to respect one of the following criteria :
+- The campaign is public (his `is_private` flag is set to false)
+- You are the creator of the campaign
+- You have an invitation not yet accepted in this campaign (`accepted` is false in the invitation)
+- You have an accepted invitation in the campaign (`accepted` is true)
+
+## Parameters
+
+| field name | field type | required |
+|------------|------------|----------|
+| session_id | string     | yes      |
+
 ## Example
 
 ### Request
