@@ -146,6 +146,9 @@ This route is used to obtain informations about a specific campaign. To be autho
 - You have an invitation not yet accepted in this campaign (`accepted` is false in the invitation)
 - You have an accepted invitation in the campaign (`accepted` is true)
 
+1. Parameters
+2. 
+
 ## Parameters
 
 | field name | field type | required |
@@ -177,6 +180,14 @@ JSON Body : {
   }
 }
 ```
+
+## 400 errors
+
+### Session not found
+
+## 403 errors
+
+### Session not authorized
 
 ## 404 errors
 
