@@ -25,13 +25,8 @@ JSON Body : {
     "path" : "https://arkaan-services.herokuapp.com/",
     "key" : "services",
     "id" : "<service ID>",
-    "routes" : [
-      {
-        "id" : "<route ID>",
-        "path" : "/",
-        "verb" : "get"
-      }
-    ]
+    "routes" : 4,
+    "instances" : 2
   }
 }
 ```
